@@ -3,6 +3,26 @@
     <channel>
         <title>Speed Updates</title>
         <item>
+            <title>Version 2.7.59</title>
+            <pubDate>Fri, 11 Dec 2026 16:20:16 +0000</pubDate>
+            <sparkle:version>2.7.59</sparkle:version>
+            <sparkle:shortVersionString>2.7.59</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>Version 2.7.59</h2>
+                <ul>
+                    <li>Long subtask titles like URLs no longer overflow the row</li>\n                    <li>clicking a subtask no longer closes the task editor</li>\n                </ul>
+            ]]></description>
+            <link>https://github.com/jetlej/speed-releases/releases/tag/v2.7.59</link>
+            <enclosure
+                url="https://github.com/jetlej/speed-releases/releases/download/v2.7.59/Speed.app.zip"
+                sparkle:version="2.7.59"
+                sparkle:shortVersionString="2.7.59"
+                length="6877364"
+                type="application/octet-stream"
+                sparkle:edSignature="gpe3TWBS7ILIw5HMBT9ZTqYSZChqpXuwRoJkwMxAeELqQDTguBROmo2QLWCwFzWdNmwSCfXSSW72qYt3UV80BQ=="
+            />
+        </item>
+        <item>
             <title>Version 2.7.58</title>
             <pubDate>Fri, 11 Dec 2026 00:31:17 +0000</pubDate>
             <sparkle:version>2.7.58</sparkle:version>
