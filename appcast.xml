@@ -3,6 +3,26 @@
     <channel>
         <title>Speed Updates</title>
         <item>
+            <title>Version 2.7.58</title>
+            <pubDate>Fri, 11 Dec 2026 00:31:17 +0000</pubDate>
+            <sparkle:version>2.7.58</sparkle:version>
+            <sparkle:shortVersionString>2.7.58</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>Version 2.7.58</h2>
+                <ul>
+                    <li>Subtasks: Enter adds a new subtask below, typed subtasks save without Enter, backspace on an empty subtask jumps to the one above, no text jumping when editing, smoother drag and scrolling.</li>\n                </ul>
+            ]]></description>
+            <link>https://github.com/jetlej/speed-releases/releases/tag/v2.7.58</link>
+            <enclosure
+                url="https://github.com/jetlej/speed-releases/releases/download/v2.7.58/Speed.app.zip"
+                sparkle:version="2.7.58"
+                sparkle:shortVersionString="2.7.58"
+                length="6874764"
+                type="application/octet-stream"
+                sparkle:edSignature="W9PbLcpdlGYNU4K33vv1TNr0j8jqGqOsifR3KDzfFi2dm0ch/LDugQCHGwEaYPnlTJAvLFzVULnv0Wu24BKcDA=="
+            />
+        </item>
+        <item>
             <title>Version 2.7.57</title>
             <pubDate>Thu, 10 Dec 2026 10:13:48 +0000</pubDate>
             <sparkle:version>2.7.57</sparkle:version>
